@@ -1,16 +1,13 @@
-## Hi there 👋
+# muitochave
+### Software Developer · Discord & Telegram Bots · Selfbots · UI/UX
 
-<!--
-**muitochave/muitochave** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Discord and Telegram bots with Node.js, Python, and Rust. My interests include selfbot development and creating clean, intuitive user experiences.
 
-Here are some ideas to get you started:
+### Stack
+Node.js · Python · Rust · TypeScript · JavaScript · C# · C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+Projects coming soon.
+
+### Connect
+[X](https://x.com/muitochavee)
