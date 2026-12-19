@@ -35,13 +35,13 @@ I'm interested in selfbot development and in creating clean, intuitive user expe
 
 ## Stack
 
-**Languages**  
+**Languages**
 TypeScript · JavaScript · Python · Rust · C# · C++
 
-**Runtime**  
+**Runtime**
 Node.js
 
-**Platforms**  
+**Platforms**
 Discord · Telegram
 
 ---
@@ -79,12 +79,6 @@ One line describing what it does.
 
 ## Connect
 
-[X / @muitochavee](https://x.com/muitochavee)
-
-<br>
-
-<div align="center">
-
-<sub>muitochave</sub>
-
-</div>
+<a href="https://x.com/muitochavee">
+  <img src="connect-x.png" height="44" alt="X / @muitochavee" />
+</a>
